@@ -1,0 +1,8 @@
+This package is a standalone CUDA/PTX implementation with a FlashKDA-compatible
+Python interface. It was developed with reference to the FlashKDA project.
+
+The implementation and modifications in this repository are Copyright 2026
+INT21 AI and are licensed under the MIT License.
+
+FlashKDA is distributed under the MIT License. The upstream license text is
+included in `LICENSE`.

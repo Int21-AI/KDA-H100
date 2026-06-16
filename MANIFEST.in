@@ -1,0 +1,9 @@
+include BENCHMARK_MATRIX.md
+include BENCHMARK_H20.md
+include BENCHMARK_GH200.md
+include benchmark_gh200.json
+include LICENSE
+include NOTICE
+recursive-include benchmarks *.py
+recursive-include csrc *.cu
+prune tests

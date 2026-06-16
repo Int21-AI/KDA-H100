@@ -1,0 +1,116 @@
+[
+  {
+    "case": "fixed8192",
+    "seq_lens": [
+      8192
+    ],
+    "H": 96,
+    "D": 128,
+    "state": "bf16",
+    "pool_size": 8,
+    "benchmark_mode": "full_forward_random_pool",
+    "flashkda_mean_ms": 1.140909792661667,
+    "local_FlashKDA_mean_ms": 1.4063351060152054,
+    "speedup_vs_FlashKDA": 1.232643557852474,
+    "beats_FlashKDA": true
+  },
+  {
+    "case": "var_mix6",
+    "seq_lens": [
+      1300,
+      547,
+      2048,
+      963,
+      271,
+      3063
+    ],
+    "H": 96,
+    "D": 128,
+    "state": "bf16",
+    "pool_size": 8,
+    "benchmark_mode": "full_forward_random_pool",
+    "flashkda_mean_ms": 0.9555245125293732,
+    "local_FlashKDA_mean_ms": 1.3459178553819657,
+    "speedup_vs_FlashKDA": 1.4085644457400477,
+    "beats_FlashKDA": true
+  },
+  {
+    "case": "var_equal8",
+    "seq_lens": [
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "H": 96,
+    "D": 128,
+    "state": "bf16",
+    "pool_size": 8,
+    "benchmark_mode": "full_forward_random_pool",
+    "flashkda_mean_ms": 0.9079563833475113,
+    "local_FlashKDA_mean_ms": 1.1667964160442352,
+    "speedup_vs_FlashKDA": 1.2850798093873366,
+    "beats_FlashKDA": true
+  },
+  {
+    "case": "fixed8192",
+    "seq_lens": [
+      8192
+    ],
+    "H": 64,
+    "D": 128,
+    "state": "bf16",
+    "pool_size": 8,
+    "benchmark_mode": "full_forward_random_pool",
+    "flashkda_mean_ms": 0.754738271534443,
+    "local_FlashKDA_mean_ms": 1.2002937902212143,
+    "speedup_vs_FlashKDA": 1.5903444087722245,
+    "beats_FlashKDA": true
+  },
+  {
+    "case": "var_mix6",
+    "seq_lens": [
+      1300,
+      547,
+      2048,
+      963,
+      271,
+      3063
+    ],
+    "H": 64,
+    "D": 128,
+    "state": "bf16",
+    "pool_size": 8,
+    "benchmark_mode": "full_forward_random_pool",
+    "flashkda_mean_ms": 0.7085288009047508,
+    "local_FlashKDA_mean_ms": 0.9715910722613335,
+    "speedup_vs_FlashKDA": 1.371279573985796,
+    "beats_FlashKDA": true
+  },
+  {
+    "case": "var_equal8",
+    "seq_lens": [
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "H": 64,
+    "D": 128,
+    "state": "bf16",
+    "pool_size": 8,
+    "benchmark_mode": "full_forward_random_pool",
+    "flashkda_mean_ms": 0.6249029109477997,
+    "local_FlashKDA_mean_ms": 0.783856447994709,
+    "speedup_vs_FlashKDA": 1.2543651729927487,
+    "beats_FlashKDA": true
+  }
+]
